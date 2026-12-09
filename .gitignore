@@ -173,3 +173,13 @@ Reporte_*.csv
 dist/
 test-results/
 playwright-report/
+
+# Generated OS metadata, Python bytecode and HTML reports
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+Desktop.ini
+desktop.ini
+*.pyo
+htmlcov/
